@@ -5,6 +5,10 @@ const FLOATING_DECORATIONS_COUNT = 10; // Number of floating decorative emojis
 // Modal Image Configuration - Adjust opacity for ethereal effect (0.0 = transparent, 1.0 = fully opaque)
 const MODAL_IMAGE_OPACITY = 0.85; // Image opacity for ethereal effect (0.0 - 1.0)
 
+// 2026 media folders
+const IMAGE_DIR = "images2026";
+const AUDIO_DIR = "audio2026";
+
 // Advent Calendar Application
 class AdventCalendar {
   constructor() {
@@ -282,7 +286,7 @@ class AdventCalendar {
 
     // Set image
     if (dayData.image) {
-      modalImage.src = `images/${dayData.image}`;
+      modalImage.src = `${IMAGE_DIR}/${dayData.image}`;
       modalImage.alt = dayData.description || `Day ${day} surprise`;
       modalImage.style.display = "block";
       modalImage.style.opacity = MODAL_IMAGE_OPACITY;
@@ -301,7 +305,7 @@ class AdventCalendar {
     // Set audio and show music selector
     const musicSelector = document.querySelector(".music-selector");
     if (dayData.audio) {
-      modalAudio.src = `audio/${dayData.audio}`;
+      modalAudio.src = `${AUDIO_DIR}/${dayData.audio}`;
       modalAudio.style.display = "block";
       if (musicSelector) {
         musicSelector.style.display = "flex";
@@ -346,7 +350,7 @@ class AdventCalendar {
         const wasPlaying = !modalAudio.paused;
         const currentTime = modalAudio.currentTime;
 
-        modalAudio.src = `audio/${songFile}`;
+        modalAudio.src = `${AUDIO_DIR}/${songFile}`;
         modalAudio.load();
 
         if (wasPlaying) {

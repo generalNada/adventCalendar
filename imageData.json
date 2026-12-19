@@ -2,126 +2,126 @@
   "12-01": {
     "image": "adventImage_1.jpg",
     "audio": "adCar_1.mp3",
-    "description": "Welcome to the Advent Calendar! 🎄 Oh Come All Ye Faithful!"
+    "description": "Welcome to the Advent Calendar! 🎄 Oh Holy Night!"
   },
   "12-02": {
     "image": "adventImage_2.jpg",
     "audio": "adCar_2.mp3",
-    "description": "Little Child Of Bethlehem!"
+    "description": "O Little Town of Bethlehem! - Cedarmont Kids"
   },
   "12-03": {
     "image": "adventImage_3.jpg",
     "audio": "adCar_3.mp3",
-    "description": "Oh Holy Night!"
+    "description": "Rudolph The Red-Nosed Reindeer! - Gene Autry"
   },
   "12-04": {
     "image": "adventImage_4.jpg",
     "audio": "adCar_4.mp3",
-    "description": "Ding Dong Merrily on High!"
+    "description": "Oh Come All Ye Faithful!"
   },
   "12-05": {
     "image": "adventImage_5.jpg",
     "audio": "adCar_5.mp3",
-    "description": "Rockin' Around The Christmas Tree! - Brenda Lee"
+    "description": "Have A Holly Jolly Christmas! - Burl Ives"
   },
   "12-06": {
     "image": "adventImage_6.jpg",
     "audio": "adCar_6.mp3",
-    "description": "Silent Night!"
+    "description": "Last Christmas! - Wham!"
   },
   "12-07": {
     "image": "adventImage_7.jpg",
     "audio": "adCar_7.mp3",
-    "description": "Moonlight Sonata! - Ludwïg van Beethoven"
+    "description": "Blue X-Mas! - Elvis Presley"
   },
   "12-08": {
     "image": "adventImage_8.jpg",
     "audio": "adCar_8.mp3",
-    "description": "Fur Elise! - Ludwïg van Beethoven"
+    "description": "Christmas Time! - Bryan Adams"
   },
   "12-09": {
     "image": "adventImage_9.jpg",
     "audio": "adCar_9.mp3",
-    "description": "All I Want For X-Mas Is You! - Mariah Carey"
+    "description": "War Is Over! - John Lennon"
   },
   "12-10": {
     "image": "adventImage_10.jpg",
     "audio": "adCar_10.mp3",
-    "description": "Have A Holly Jolly Christmas! - Burl Ives"
+    "description": "Jingle Bell Rock! - Bobby Helms"
   },
   "12-11": {
     "image": "adventImage_11.jpg",
     "audio": "adCar_11.mp3",
-    "description": "Frosty The Snowman! - Gene Autry"
+    "description": "Let It Snow! - Love To Sing"
   },
   "12-12": {
     "image": "adventImage_12.jpg",
     "audio": "adCar_12.mp3",
-    "description": "Blue X-Mas! - Elvis Presley"
+    "description": "Santa Claus Is Coming To Town! - Bruce Springsteen"
   },
   "12-13": {
     "image": "adventImage_13.jpg",
     "audio": "adCar_13.mp3",
-    "description": "Here Comes Santa Claus!"
+    "description": "Fairytale Of NY! - The Pogues"
   },
   "12-14": {
     "image": "adventImage_14.jpg",
     "audio": "adCar_14.mp3",
-    "description": "Fairytale Of NY! - The Pogues"
+    "description": "Jingle Bells! - Simple Children"
   },
   "12-15": {
-      "image": "adventImage_15.jpg",
+    "image": "adventImage_15.jpg",
     "audio": "adCar_15.mp3",
-    "description": "Christmas Time! - Bryan Adams"
+    "description": "Angels We Have Heard On High! - A Nice Choir"
   },
   "12-16": {
     "image": "adventImage_16.jpg",
     "audio": "adCar_16.mp3",
-    "description": "Last Christmas! - Wham!"
+    "description": "Frosty The Snowman! - Gene Autry"
   },
   "12-17": {
     "image": "adventImage_17.jpg",
     "audio": "adCar_17.mp3",
-    "description": "War Is Over! - John Lennon"
+    "description": "Here Comes Santa Claus!"
   },
   "12-18": {
     "image": "adventImage_18.jpg",
     "audio": "adCar_18.mp3",
-    "description": "Walking In A Winter Wonderland! - Elvis Presley"
+    "description": "Fur Elise! - Ludwïg van Beethoven"
   },
   "12-19": {
     "image": "adventImage_19.jpg",
     "audio": "adCar_19.mp3",
-    "description": "Santa Claus Is Coming To Town! - Bruce Springsteen"
+    "description": "All I Want For X-Mas Is You! - Mariah Carey"
   },
   "12-20": {
     "image": "adventImage_20.jpg",
     "audio": "adCar_20.mp3",
-    "description": "O Little Town of Bethlehem! -  Cedarmont Kids"
+    "description": "Little Child Of Bethlehem!"
   },
   "12-21": {
     "image": "adventImage_21.jpg",
     "audio": "adCar_21.mp3",
-    "description": "Jingle Bell Rock! - Bobby Helms"
+    "description": "Moonlight Sonata! - Ludwïg van Beethoven"
   },
   "12-22": {
     "image": "adventImage_22.jpg",
     "audio": "adCar_22.mp3",
-    "description": "Angels We Have Heard On High! - A Nice Choir"
+    "description": "Ding Dong Merrily on High!"
   },
   "12-23": {
     "image": "adventImage_23.jpg",
     "audio": "adCar_23.mp3",
-    "description": "Let It Snow! - Love To Sing"
+    "description": "Silent Night!"
   },
   "12-24": {
     "image": "adventImage_24.jpg",
     "audio": "adCar_24.mp3",
-    "description": "Jingle Bells!! - Simple Children - Christmas Eve! 🎅"
+    "description": "Rockin' Around The Christmas Tree! - Brenda Lee - Christmas Eve! 🎅"
   },
   "12-25": {
     "image": "adventImage_25.jpg",
     "audio": "adCar_25.mp3",
-    "description": "Rudolph The Red-Nosed Reindeer!! Gene Autry -- Merry Christmas! 🎄🎁"
+    "description": "Walking In A Winter Wonderland! - Elvis Presley -- Merry Christmas! 🎄🎁"
   }
 }
