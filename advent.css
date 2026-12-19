@@ -6,7 +6,8 @@
 
 body {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background-image: linear-gradient(
+  background-image:
+    linear-gradient(
       135deg,
       rgba(13, 40, 24, 0.6) 0%,
       rgba(26, 77, 46, 0.6) 25%,
@@ -14,9 +15,13 @@ body {
       rgba(139, 0, 0, 0.6) 75%,
       rgba(13, 40, 24, 0.6) 100%
     ),
-    url("images2026/christmasUnderlay.jpg");
-  background-size: 400% 400%, cover;
-  background-position: 0% 50%, center center;
+    url("images2026/christmas2026Underlay.jpg");
+  background-size:
+    400% 400%,
+    cover;
+  background-position:
+    0% 50%,
+    center center;
   background-repeat: no-repeat, no-repeat;
   background-attachment: fixed, fixed;
   animation: gradientShift 15s ease infinite;
@@ -149,12 +154,17 @@ header {
 h1 {
   font-size: 2.5rem;
   margin-bottom: 10px;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5), 0 0 20px rgba(144, 255, 164, 0.5);
+  text-shadow:
+    2px 2px 4px rgba(0, 0, 0, 0.5),
+    0 0 20px rgba(144, 255, 164, 0.5);
   color: #bdfc9d;
   position: relative;
   z-index: 2;
   cursor: pointer;
-  transition: transform 0.2s ease, text-shadow 0.3s ease, color 0.3s ease;
+  transition:
+    transform 0.2s ease,
+    text-shadow 0.3s ease,
+    color 0.3s ease;
 }
 
 h1:hover {
@@ -270,11 +280,13 @@ h1:focus-visible {
   font-weight: bold;
   cursor: pointer;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4), 0 0 10px rgba(13, 122, 57, 0.25);
+  box-shadow:
+    0 4px 6px rgba(0, 0, 0, 0.4),
+    0 0 10px rgba(13, 122, 57, 0.25);
   position: relative;
   overflow: hidden;
   animation: borderPulse 4s ease-in-out infinite;
-  opacity: .5;
+  opacity: 0.5;
 }
 
 .day-card::before {
@@ -299,7 +311,9 @@ h1:focus-visible {
 
 .day-card:hover {
   transform: translateY(-5px) scale(1.05);
-  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.5), 0 0 20px rgba(255, 75, 102, 0.45);
+  box-shadow:
+    0 8px 15px rgba(0, 0, 0, 0.5),
+    0 0 20px rgba(255, 75, 102, 0.45);
   border-color: #ff4b66;
   background: linear-gradient(135deg, #ff1744 0%, #c41e3a 100%);
 }
@@ -321,7 +335,9 @@ h1:focus-visible {
 .day-card.opened {
   background: linear-gradient(135deg, #228b22 0%, #32cd32 100%);
   border-color: #ff4b66;
-  box-shadow: 0 0 25px rgba(255, 75, 102, 0.6), 0 0 15px rgba(34, 139, 34, 0.45);
+  box-shadow:
+    0 0 25px rgba(255, 75, 102, 0.6),
+    0 0 15px rgba(34, 139, 34, 0.45);
 }
 
 .day-card.opened:hover {
@@ -331,7 +347,9 @@ h1:focus-visible {
 .day-number {
   z-index: 1;
   color: #d8ffb0;
-  text-shadow: 0 0 6px rgba(0, 0, 0, 0.6), 0 0 10px rgba(148, 255, 142, 0.4);
+  text-shadow:
+    0 0 6px rgba(0, 0, 0, 0.6),
+    0 0 10px rgba(148, 255, 142, 0.4);
   font-size: 1.9rem;
   transition: transform 0.3s ease;
 }
@@ -427,7 +445,9 @@ h1:focus-visible {
   transition: all 0.3s;
   line-height: 1;
   z-index: 1002; /* Above snowflakes */
-  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.9), 0 0 15px rgba(255, 215, 0, 0.8);
+  text-shadow:
+    2px 2px 8px rgba(0, 0, 0, 0.9),
+    0 0 15px rgba(255, 215, 0, 0.8);
   background: rgba(0, 0, 0, 0.5); /* Adjust background opacity */
   border-radius: 50%;
   width: 60px; /* Adjust button size */
@@ -437,7 +457,9 @@ h1:focus-visible {
   justify-content: center;
   backdrop-filter: blur(10px);
   border: 2px solid rgba(255, 255, 255, 0.3);
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5), 0 0 20px rgba(255, 215, 0, 0.3);
+  box-shadow:
+    0 4px 15px rgba(0, 0, 0, 0.5),
+    0 0 20px rgba(255, 215, 0, 0.3);
 }
 
 .close:hover {
@@ -446,7 +468,9 @@ h1:focus-visible {
   transform: scale(1.15);
   background: rgba(0, 0, 0, 0.7);
   border-color: rgba(255, 215, 0, 0.6);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7), 0 0 30px rgba(255, 215, 0, 0.6);
+  box-shadow:
+    0 4px 20px rgba(0, 0, 0, 0.7),
+    0 0 30px rgba(255, 215, 0, 0.6);
 }
 
 /* Music Selector - Upper Left */
@@ -480,7 +504,9 @@ h1:focus-visible {
   transform: scale(1.1);
   background: rgba(0, 0, 0, 0.7);
   border-color: rgba(255, 215, 0, 0.6);
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6), 0 0 20px rgba(255, 215, 0, 0.3);
+  box-shadow:
+    0 4px 20px rgba(0, 0, 0, 0.6),
+    0 0 20px rgba(255, 215, 0, 0.3);
 }
 
 .music-select-btn:active {
@@ -532,7 +558,9 @@ h1:focus-visible {
   font-size: 1.2rem;
   color: #fff;
   text-align: center;
-  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8), 0 0 10px rgba(255, 255, 255, 0.3);
+  text-shadow:
+    2px 2px 4px rgba(0, 0, 0, 0.8),
+    0 0 10px rgba(255, 255, 255, 0.3);
   padding: 8px 12px;
   background: transparent; /* No background block */
   pointer-events: none; /* Allow clicks to pass through */
@@ -586,15 +614,21 @@ h1:focus-visible {
 @keyframes borderPulse {
   0% {
     border-color: #8b001f;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4), 0 0 6px rgba(139, 0, 31, 0.35);
+    box-shadow:
+      0 4px 6px rgba(0, 0, 0, 0.4),
+      0 0 6px rgba(139, 0, 31, 0.35);
   }
   50% {
     border-color: #ff4b66;
-    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.5), 0 0 18px rgba(255, 75, 102, 0.5);
+    box-shadow:
+      0 6px 10px rgba(0, 0, 0, 0.5),
+      0 0 18px rgba(255, 75, 102, 0.5);
   }
   100% {
     border-color: #8b001f;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4), 0 0 6px rgba(139, 0, 31, 0.35);
+    box-shadow:
+      0 4px 6px rgba(0, 0, 0, 0.4),
+      0 0 6px rgba(139, 0, 31, 0.35);
   }
 }
 
